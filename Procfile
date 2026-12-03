@@ -1,1 +1,1 @@
-worker: python "$(ls *.py | head -n 1)"
+worker: python main-4.py
